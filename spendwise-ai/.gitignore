@@ -1,0 +1,15 @@
+# backend
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/database.db
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# android
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/build/
+frontend/.env
